@@ -19,7 +19,7 @@ inline constexpr unsigned int __gmobfctr____fnv1a_hash(const char* str) {
 /*
 Example usage:
 
-#include <user95401.game-objects-factory/include/main.hpp>
+#include <roadhogstudios.game-objects-factory-extended/include/main.hpp>
 
 #include <Geode/Geode.hpp>
 using namespace geode::prelude;
