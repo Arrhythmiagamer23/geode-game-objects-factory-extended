@@ -15,17 +15,17 @@ It's a good idea though, I will say.
 So i recommend you to use [geode-download-dependency-cmake](https://github.com/user95401/geode-download-dependency-cmake) tool to include this mod as dependency for yours.
 
 ## Independence (optionally)
-You can include WHOLE FACTORY IMPL in to your mod to fully avoid dependency for user95401.game-objects-factory mod:
+You can include WHOLE FACTORY IMPL in to your mod to fully avoid dependency for roadhogstudios.game-objects-factory-extended mod:
 ```cpp
 //in your main.cpp (or any other .cpp whatever)
 
-#include <user95401.game-objects-factory/include/main.hpp>
-#include <user95401.game-objects-factory/include/impl.hpp> // include this also!!!
+#include <roadhogstudios.game-objects-factory-extended/include/main.hpp>
+#include <roadhogstudios.game-objects-factory-extended/include/impl.hpp> // include this also!!!
 ```
-And in mod.json, add not important type of dep so it can work without user95401.game-objects-factory:
+And in mod.json, add not important type of dep so it can work without roadhogstudios.game-objects-factory-extended:
 ```json
 "dependencies": {
-	"user95401.game-objects-factory": {
+	"roadhogstudios.game-objects-factory-extended": {
 		"version": ">=v1.0.0",
 		"importance": "suggested"
 	},
@@ -112,12 +112,12 @@ https://github.com/user95401/geode-game-objects-factory/blob/master/src/main.cpp
 ```json
 "dependencies": {
 	"user95401.sprite-frames-unity": ">=v1.0.0",
-	"user95401.game-objects-factory": ">=v1.0.0"
+	"roadhogstudios.game-objects-factory-extended": ">=v1.0.0"
 }
 ```
 #### main.cpp:
 ```cpp
-#include <user95401.game-objects-factory/include/main.hpp>
+#include <roadhogstudios.game-objects-factory-extended/include/main.hpp>
 
 #include <Geode/Geode.hpp>
 using namespace geode::prelude;
